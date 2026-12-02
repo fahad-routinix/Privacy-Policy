@@ -29,7 +29,7 @@ blockquote { margin:1rem 0; padding:.2rem 1rem; border-left:3px solid var(--acce
 <main>
 <h1 id="routinix-privacy-policy">Routinix Privacy Policy</h1>
 <p><strong>Effective date:</strong> 27 November 2026<br>
-<strong>Last updated:</strong> 27 November 2026</p>
+<strong>Last updated:</strong> 2 December 2026</p>
 <p>This Privacy Policy explains how Routinix ("Routinix", "we", "us" or "our") collects, uses, shares and protects information when you use the Routinix mobile application for Android (the "App") and the related services at routinix.app (together, the "Services").</p>
 <p>Routinix helps you build daily routines, block distracting apps and websites while a routine is active or after a daily limit is reached, and stay motivated through points, streaks, leaderboards and a moderated community feed.</p>
 <p>You can read this policy at any time in the App under Settings &gt; Legal &gt; Privacy Policy, or on the sign-in screen. If you have questions, contact us at <a href="mailto:fahad@routinix.app">fahad@routinix.app</a>.</p>
@@ -74,7 +74,7 @@ blockquote { margin:1rem 0; padding:.2rem 1rem; border-left:3px solid var(--acce
 <p>The following information is used by the App on your phone and is <strong>not sent to our servers</strong>:</p>
 <ul>
 <li><strong>Which app is in the foreground</strong>, read through the Accessibility Service, so the App can show its block screen when you open an app that is blocked by a routine or by a daily limit.</li>
-<li><strong>The web address in a supported browser's address bar</strong> (Chrome, Samsung Internet, Firefox, Edge, Brave, Opera and DuckDuckGo), read through the Accessibility Service <strong>only after you turn on Website blocking and agree to the explanation shown in the App</strong>. The App compares only the website's name with your blocked-website list and, if you leave it on, a built-in list of adult sites. Page content is never read. When a site is blocked, the App goes back, opens a neutral page (google.com) and shows its block screen. Your blocked-website list is stored only on your device.</li>
+<li><strong>The web address in a supported browser's address bar</strong> (Chrome, Samsung Internet, Firefox, Firefox Focus, Edge, Brave, Opera, Opera Mini, DuckDuckGo, Vivaldi, Kiwi, Chromium and Mi Browser), read through the Accessibility Service <strong>only after you turn on Website blocking and agree to the explanation shown in the App</strong>. The App compares only the website's name with your blocked-website list and, if you leave it on, a built-in list of adult sites. Page content is never read. When a site is blocked, the App goes back, opens a neutral page (google.com) and shows its block screen. Your blocked-website list is stored only on your device.</li>
 <li><strong>App usage time</strong> for the last 7 days and today, read through Usage Access, to show your screen-time statistics and enforce daily limits.</li>
 <li><strong>The list of launchable apps installed on your device</strong>, so you can choose which apps to block. Only the apps you select are saved to your account (Section 2.1).</li>
 </ul>
@@ -101,6 +101,16 @@ blockquote { margin:1rem 0; padding:.2rem 1rem; border-left:3px solid var(--acce
 <li><strong>Vibrate</strong>: for notification alerts.</li>
 </ul>
 <p>The App does not request access to your location, contacts, camera, microphone, photos or files, phone, SMS, or fingerprint or face unlock. Device admin access is used only for the optional uninstall protection described above.</p>
+<h3 id="33-use-of-the-accessibilityservice-api">3.3 Use of the AccessibilityService API</h3>
+<p>Routinix uses Android's <strong>AccessibilityService API</strong> for one core feature: <strong>app and website blocking</strong>, a digital wellbeing and self-control feature that you set up and turn on yourself. Routinix is not an accessibility tool for people with disabilities and does not declare itself as one.</p>
+<ul>
+<li><strong>What it reads:</strong> the package name of the app currently in the foreground and, only if you turn on Website blocking, the web address in the address bar of a supported browser.</li>
+<li><strong>Why:</strong> to show the block screen when you open an app or website that you chose to block during a routine or after a daily limit is reached.</li>
+<li><strong>What it does:</strong> goes back or to the home screen, opens a neutral page (google.com) in the browser for a blocked website, and shows the Routinix block screen. It does not perform any other action on your behalf.</li>
+<li><strong>What it does not do:</strong> it does not read page content, what you type, your messages, passwords or other content inside apps; it does not record your browsing history; it does not change your settings; and it is <strong>never used to stop you from turning off the Accessibility Service or uninstalling Routinix or any other app</strong>. The optional uninstall protection uses device admin only (Section 3.1).</li>
+<li><strong>Data handling:</strong> everything read through the Accessibility Service is processed on your device only. It is not stored on our servers, shared with anyone or sold, and it is not used for advertising.</li>
+<li><strong>Consent:</strong> before you enable it, the App shows a screen explaining this use and asks you to tap "Agree". You can turn it off at any time in Android Settings &gt; Accessibility &gt; Routinix. App, website and daily-limit blocking stop working while it is off.</li>
+</ul>
 <hr />
 <h2 id="4-how-we-use-information">4. How we use information</h2>
 <p>We use information to:</p>
@@ -130,10 +140,13 @@ blockquote { margin:1rem 0; padding:.2rem 1rem; border-left:3px solid var(--acce
 <ul>
 <li><strong>Other users.</strong> Your display name, avatar, points, rank, level and the posts you publish in the motivation feed are visible to other users. Your email address, date of birth and blocking settings are not shown to other users.</li>
 <li><strong>Your trusted contact.</strong> If you add a trusted contact, we email them a code and tell them it is for your Routinix unlock request.</li>
-<li><strong>Service providers</strong> that process data on our behalf under contracts that require them to protect it:</li>
+<li><strong>Service providers</strong> that process data on our behalf under contracts that require them to protect it:
+<ul>
 <li>Google: Google Sign-In, Firebase Cloud Messaging (push notifications), Google Play Billing (purchases), Google Play Install Referrer, Google Play in-app updates, and Google Fonts (fonts used in the App);</li>
 <li>Amazon Web Services (AWS Lightsail, Mumbai region, India), for hosting our servers, database and backups, and Amazon SES for sending account emails;</li>
 <li>OpenAI, where enabled, to automatically check community posts for harmful content. Only the text of a submitted post is sent for this check.</li>
+</ul>
+</li>
 <li><strong>Legal and safety reasons.</strong> If required by law, or if we believe in good faith that disclosure is needed to protect the rights, property or safety of Routinix, our users or others.</li>
 <li><strong>Business transfers.</strong> If Routinix is involved in a merger, acquisition or sale of assets, your information may be transferred, and we will tell you before it becomes subject to a different privacy policy.</li>
 </ul>
